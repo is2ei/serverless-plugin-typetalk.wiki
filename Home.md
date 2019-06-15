@@ -5,6 +5,7 @@
 
 ### Examples
 - [haftahave/serverless-ses-template](https://github.com/haftahave/serverless-ses-template)
+- [serverless/enterprise-plugin](https://github.com/serverless/enterprise-plugin)
 - [awkward/serverless-plugin-slack](https://github.com/awkward/serverless-plugin-slack)
 - [benlau/serverless-telegram-bot-plugin](https://github.com/benlau/serverless-telegram-bot-plugin)
 - [maasglobal/serverless-plugin-notification](https://github.com/maasglobal/serverless-plugin-notification)
