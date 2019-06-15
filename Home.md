@@ -1,3 +1,4 @@
+- [Serverless Framework - AWS Lambda Guide - Plugins](https://serverless.com/framework/docs/providers/aws/guide/plugins/)
 - [awkward/serverless-plugin-slack](https://github.com/awkward/serverless-plugin-slack)
 - [benlau/serverless-telegram-bot-plugin](https://github.com/benlau/serverless-telegram-bot-plugin)
 - [maasglobal/serverless-plugin-notification](https://github.com/maasglobal/serverless-plugin-notification)
