@@ -6,6 +6,7 @@
 - [HyperBrain/lifecycle-cheat-sheet.md](https://gist.github.com/HyperBrain/50d38027a8f57778d5b0f135d80ea406)
 
 ### Examples
+- [serverless/plugins](https://github.com/serverless/plugins)
 - [haftahave/serverless-ses-template](https://github.com/haftahave/serverless-ses-template)
 - [serverless/enterprise-plugin](https://github.com/serverless/enterprise-plugin)
 - [awkward/serverless-plugin-slack](https://github.com/awkward/serverless-plugin-slack)
